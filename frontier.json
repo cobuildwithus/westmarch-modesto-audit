@@ -1,0 +1,12 @@
+{
+  "slug": "modesto-audit",
+  "nodeId": "modesto-audit",
+  "title": "Modesto spending audit",
+  "shortLabel": "Modesto audit",
+  "question": "Where does Modesto's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-modesto-audit",
+  "benchmarkToolsSha": null
+}
